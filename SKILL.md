@@ -3,7 +3,7 @@ name: cad-view
 description: 在本机用 cad_view 打开、浏览、查找和定位二维 DWG，回答用户在浏览器提交的选区或测量问题。适用于“打开地下室结构图”“解释这里”“我框好了”“回到原图”。优先使用当前 cad_view 连接。
 license: LicenseRef-MITNC-1.0
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # 看图与答疑
